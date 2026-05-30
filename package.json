@@ -11,7 +11,9 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "build:vercel": "vite build",
-    "vercel:check": "VERCEL=1 vite build && test -f .vercel/output/config.json && test -d .vercel/output/functions/__server.func && test -d .vercel/output/static"
+    "vercel:check": "VERCEL=1 vite build && test -f .vercel/output/config.json && test -d .vercel/output/functions/__server.func && test -d .vercel/output/static",
+    "deploy": "npx vercel",
+    "deploy:prod": "npx vercel --prod"
   },
   "dependencies": {
     "@cloudflare/vite-plugin": "^1.25.5",
